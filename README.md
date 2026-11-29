@@ -1,7 +1,7 @@
 # Muna
 About me
 # 💫 About Me:
-I'm junior front end developer and looking foe help with improving <br>UI responsiveness<br>Fun fact : I enjoy learning by building real projects and testing things <br>directly<br>
+I'm junior front end developer and looking for help with improving <br>UI responsiveness<br>Fun fact : I enjoy learning by building real projects and testing things <br>directly<br>
 
 
 # 💻 Tech Stack:
